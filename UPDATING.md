@@ -56,3 +56,7 @@ The day the first one is posted:
 - BITS Pilani is the lead education credential.
 - Keep the About bio to one short paragraph, and don't mention when the site was made
   (rules set 2026-07-16).
+- The employer is **Arcfront**. Never write "formerly Scaler AI Labs" or "Evaratus", and no
+  customer names, specific projects, data or process (company guidance, 2026-11-20).
+- Lead with evaluations and training tasks for AI agents. Safety is one part of the work, not the
+  headline. Keep copy short and plain, website-shaped, not resume-shaped (Mohit, 2026-12-13).
